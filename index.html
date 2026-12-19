@@ -4,6 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>麗山高中生物專題研究與科展競賽典藏館（2026 完整版）</title>
+  <link rel="icon" type="image/jpeg" href="assets/lssh_bio_logo.jpg" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
@@ -11,23 +12,26 @@
   <div class="a11y-bar" role="toolbar" aria-label="教學投影與閱讀設定工具列">
     <div class="a11y-inner">
       <div class="a11y-left">
-        <span class="a11y-brand">教室投影與閱讀設定</span>
+        <a href="#overview" class="a11y-logo-link" title="回到總整理首頁">
+          <img src="assets/lssh_bio_logo.jpg" alt="麗山生物 LSSH BIO 標誌" class="a11y-logo-mini" />
+          <span class="a11y-brand">麗山生物｜林獻升、郭瓊華老師</span>
+        </a>
+        <a class="tool-btn tool-link tool-link-video" href="https://youtu.be/nWEb1oT06OE" target="_blank" rel="noopener noreferrer" title="開啟教學影片（YouTube）">▶ 教學影片</a>
+        <a class="tool-btn tool-link tool-link-audio" href="https://froglssh.github.io/lssh-bio-research-topics-full-2026/" target="_blank" rel="noopener noreferrer" title="開啟 500 頁有聲版簡報網頁（公開免密碼）">🔊 有聲簡報</a>
+        <a class="tool-btn tool-link tool-link-report" href="https://drive.google.com/drive/u/0/folders/0B5e4KVIrWG40Zno1c2dOWTRIU28?resourcekey=0-jwxapucMIodWijm-TMe0QQ" target="_blank" rel="noopener noreferrer" title="查看歷屆專題成果報告書（Google 雲端資料夾）">📁 原始報告書</a>
+        <button id="theme-toggle-btn" class="tool-btn" type="button" title="切換典藏紙色 / 暗室投影護眼模式">☾ 暗室投影</button>
+        <button id="awards-hub-btn" class="tool-btn tool-btn-award" type="button" title="瀏覽所有科展獲獎作品與得獎原因剖析">🏆 獲獎榮譽榜</button>
+      </div>
+      <div class="a11y-right" aria-label="文字放大縮小與全螢幕控制">
         <div class="tool-group" aria-label="文字大小調整">
           <button id="font-dec-btn" class="tool-btn" type="button" title="縮小文字">A- 縮小</button>
           <button id="font-reset-btn" class="tool-btn tool-scale-readout" type="button" title="重設為預設大小 (100%)">100%</button>
           <button id="font-inc-btn" class="tool-btn" type="button" title="放大文字">A+ 放大</button>
         </div>
         <div class="tool-group" aria-label="全螢幕與簡報播放">
-          <button id="fullscreen-toggle-btn" class="tool-btn" type="button" title="切換瀏覽器全螢幕模式">⛶ 網頁全螢幕</button>
-          <button id="slideshow-launch-btn" class="tool-btn tool-btn-primary" type="button" title="全螢幕播放簡報投影片與海報">▶ 全螢幕播放</button>
+          <button id="fullscreen-toggle-btn" class="tool-btn" type="button" title="切換瀏覽器全螢幕模式">⛶ 全螢幕</button>
+          <button id="slideshow-launch-btn" class="tool-btn tool-btn-primary" type="button" title="全螢幕播放簡報投影片與海報">▶ 播放</button>
         </div>
-      </div>
-      <div class="a11y-right">
-        <a class="tool-btn tool-link tool-link-video" href="https://youtu.be/nWEb1oT06OE" target="_blank" rel="noopener noreferrer" title="開啟教學影片（YouTube）">▶ 教學影片</a>
-        <a class="tool-btn tool-link tool-link-audio" href="https://froglssh.github.io/lssh-bio-research-topics-full-2026/" target="_blank" rel="noopener noreferrer" title="開啟 500 頁有聲版簡報網頁（公開免密碼）">🔊 有聲簡報</a>
-        <a class="tool-btn tool-link tool-link-report" href="https://drive.google.com/drive/u/0/folders/0B5e4KVIrWG40Zno1c2dOWTRIU28?resourcekey=0-jwxapucMIodWijm-TMe0QQ" target="_blank" rel="noopener noreferrer" title="查看歷屆專題成果報告書（Google 雲端資料夾）">📁 原始報告書</a>
-        <button id="theme-toggle-btn" class="tool-btn" type="button" title="切換典藏紙色 / 暗室投影護眼模式">☾ 暗室投影</button>
-        <button id="awards-hub-btn" class="tool-btn tool-btn-award" type="button" title="瀏覽所有科展獲獎作品與得獎原因剖析">🏆 獲獎榮譽榜</button>
       </div>
     </div>
   </div>
@@ -37,8 +41,14 @@
     <div class="header-inner">
       <div class="brand-row">
         <a href="#overview" class="brand-title-group" id="brand-home-link">
-          <span class="brand-eyebrow">TAIPEI MUNICIPAL LISHAN HIGH SCHOOL · BIOLOGY RESEARCH &amp; SCIENCE FAIR ARCHIVE</span>
-          <h1 class="brand-title">麗山高中生物專題研究與科展競賽典藏館 <span class="year-badge">2026 完整版</span></h1>
+          <span class="brand-logo-wrap">
+            <img src="assets/lssh_bio_logo.jpg" alt="麗山高中生物科 LSSH BIO 吉祥物圖案" class="brand-logo" />
+          </span>
+          <span class="brand-text-wrap">
+            <span class="brand-eyebrow">TAIPEI MUNICIPAL LISHAN HIGH SCHOOL · BIOLOGY RESEARCH &amp; SCIENCE FAIR ARCHIVE</span>
+            <h1 class="brand-title">麗山高中生物專題研究與科展競賽典藏館 <span class="year-badge">2026 完整版</span></h1>
+            <span class="brand-teachers">授課／指導教師：<strong>林獻升老師、郭瓊華老師</strong></span>
+          </span>
         </a>
         <div class="search-box-wrap">
           <label for="global-search" class="sr-only">搜尋研究主題、學生姓名、教授、比賽獎項或頁碼</label>
@@ -67,6 +77,10 @@
         <a href="https://froglssh.github.io/lssh-bio-research-topics-full-2026/" target="_blank" rel="noopener noreferrer">🔊 有聲版簡報網頁（公開免密碼）↗</a>
         <span aria-hidden="true">·</span>
         <a href="https://drive.google.com/drive/u/0/folders/0B5e4KVIrWG40Zno1c2dOWTRIU28?resourcekey=0-jwxapucMIodWijm-TMe0QQ" target="_blank" rel="noopener noreferrer">📁 歷屆專題成果報告書（Google 雲端總資料夾）↗</a>
+      </div>
+      <div class="footer-brand">
+        <img src="assets/lssh_bio_logo.jpg" alt="麗山生物 LSSH BIO 圖案" class="footer-logo" />
+        <p class="footer-teachers">臺北市立麗山高級中學 生物科｜授課／指導教師：<strong>林獻升老師、郭瓊華老師</strong></p>
       </div>
       <p>臺北市立麗山高級中學 生物科專題研究與科展競賽典藏彙編（涵蓋完整 500 頁簡報、海報與得獎紀錄）</p>
       <p class="footer-motto">Love biology · Love yourself · Love nature life｜探尋繽紛美妙的生物・編織幸福圓滿的生命</p>

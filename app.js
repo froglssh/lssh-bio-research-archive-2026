@@ -134,7 +134,7 @@
   fsToggleBtn.addEventListener("click", () => toggleFullscreen(document.documentElement));
   document.addEventListener("fullscreenchange", () => {
     const active = Boolean(document.fullscreenElement);
-    fsToggleBtn.textContent = active ? "⤫ 退出全螢幕" : "⛶ 網頁全螢幕";
+    fsToggleBtn.textContent = active ? "⤫ 退出全螢幕" : "⛶ 全螢幕";
     lbFsBtn.textContent = active ? "⤫ 退出全螢幕" : "⛶ 全螢幕";
   });
 
@@ -368,6 +368,7 @@
         <div>
           <span class="hero-kicker">P.1 – P.13 &amp; P.500 · 500 頁完整版典藏教學系統</span>
           <h2 class="hero-title">${esc(ov.heroTitle)}</h2>
+          <p class="hero-teacher-line"><span>授課／指導教師：<strong>林獻升老師、郭瓊華老師</strong>（臺北市立麗山高中生物科）</span></p>
           <p class="hero-desc">${esc(ov.heroSubtitle)}</p>
           <div class="kpi-grid">
             <div class="kpi-card"><div class="kpi-num">172</div><div class="kpi-label">歷屆指導專題件數</div></div>

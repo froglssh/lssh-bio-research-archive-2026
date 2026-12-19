@@ -236,9 +236,64 @@ html[data-theme="dark"] body {
   padding-bottom: 10px;
 }
 
+.a11y-logo-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  text-decoration: none;
+  color: inherit;
+  padding-right: 4px;
+}
+.a11y-logo-mini {
+  height: 26px;
+  width: auto;
+  display: block;
+  background: #fff;
+  padding: 2px 4px;
+  border-radius: 6px;
+}
+
 .brand-title-group {
   text-decoration: none;
   color: inherit;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.brand-logo-wrap {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: #fff;
+  padding: 5px 8px;
+  border-radius: 12px;
+  border: 1px solid var(--border-linen);
+  box-shadow: var(--shadow-sm);
+}
+
+.brand-logo {
+  height: 54px;
+  width: auto;
+  display: block;
+}
+
+.brand-text-wrap {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.brand-teachers {
+  display: block;
+  font-size: 0.8rem;
+  color: var(--ink-secondary);
+  margin-top: 2px;
+}
+.brand-teachers strong {
+  color: var(--accent-bio);
+  font-weight: 700;
 }
 
 .brand-eyebrow {
@@ -1645,6 +1700,42 @@ html[data-theme="dark"] .portal-card.is-report .portal-icon { background: #17352
   font-weight: 600;
 }
 .footer-links a:hover { text-decoration: underline; }
+
+.hero-teacher-line {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0 0 12px;
+  padding: 4px 12px;
+  border-radius: 999px;
+  background: var(--accent-bio-light);
+  border: 1px solid rgba(31, 92, 66, 0.18);
+  font-size: 0.86rem;
+  color: var(--ink-primary);
+}
+.hero-teacher-line strong { color: var(--accent-bio); }
+
+.footer-brand {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 6px;
+  flex-wrap: wrap;
+}
+.footer-logo {
+  height: 36px;
+  width: auto;
+  background: #fff;
+  padding: 3px 6px;
+  border-radius: 8px;
+  border: 1px solid var(--border-linen);
+}
+.footer-teachers {
+  color: var(--ink-primary);
+  font-size: 0.88rem;
+}
+.footer-teachers strong { color: var(--accent-bio); }
 
 .site-footer {
   border-top: 1px solid var(--border-linen);
