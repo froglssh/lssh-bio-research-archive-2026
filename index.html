@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" data-theme="paper">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>麗山高中生物專題研究與科展競賽典藏館（2026 完整版）</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- 最頂部常駐教學輔助工具列（文字放大／縮小／全螢幕播放／暗室模式） -->
+  <div class="a11y-bar" role="toolbar" aria-label="教學投影與閱讀設定工具列">
+    <div class="a11y-inner">
+      <div class="a11y-left">
+        <span class="a11y-brand">教室投影與閱讀設定</span>
+        <div class="tool-group" aria-label="文字大小調整">
+          <button id="font-dec-btn" class="tool-btn" type="button" title="縮小文字">A- 縮小</button>
+          <button id="font-reset-btn" class="tool-btn tool-scale-readout" type="button" title="重設為預設大小 (100%)">100%</button>
+          <button id="font-inc-btn" class="tool-btn" type="button" title="放大文字">A+ 放大</button>
+        </div>
+        <div class="tool-group" aria-label="全螢幕與簡報播放">
+          <button id="fullscreen-toggle-btn" class="tool-btn" type="button" title="切換瀏覽器全螢幕模式">⛶ 網頁全螢幕</button>
+          <button id="slideshow-launch-btn" class="tool-btn tool-btn-primary" type="button" title="全螢幕播放簡報投影片與海報">▶ 全螢幕播放</button>
+        </div>
+      </div>
+      <div class="a11y-right">
+        <a class="tool-btn tool-link tool-link-video" href="https://youtu.be/tBrkGSKiAn8" target="_blank" rel="noopener noreferrer" title="開啟教學影片（YouTube）">▶ 教學影片</a>
+        <a class="tool-btn tool-link tool-link-audio" href="https://froglssh.github.io/lssh-bio-research-topics-full-2026/" target="_blank" rel="noopener noreferrer" title="開啟 500 頁有聲版簡報網頁（公開免密碼）">🔊 有聲簡報</a>
+        <a class="tool-btn tool-link tool-link-report" href="https://drive.google.com/drive/u/0/folders/0B5e4KVIrWG40Zno1c2dOWTRIU28?resourcekey=0-jwxapucMIodWijm-TMe0QQ" target="_blank" rel="noopener noreferrer" title="查看歷屆專題成果報告書（Google 雲端資料夾）">📁 原始報告書</a>
+        <button id="theme-toggle-btn" class="tool-btn" type="button" title="切換典藏紙色 / 暗室投影護眼模式">☾ 暗室投影</button>
+        <button id="awards-hub-btn" class="tool-btn tool-btn-award" type="button" title="瀏覽所有科展獲獎作品與得獎原因剖析">🏆 獲獎榮譽榜</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 主站導覽列 -->
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="brand-row">
+        <a href="#overview" class="brand-title-group" id="brand-home-link">
+          <span class="brand-eyebrow">TAIPEI MUNICIPAL LISHAN HIGH SCHOOL · BIOLOGY RESEARCH &amp; SCIENCE FAIR ARCHIVE</span>
+          <h1 class="brand-title">麗山高中生物專題研究與科展競賽典藏館 <span class="year-badge">2026 完整版</span></h1>
+        </a>
+        <div class="search-box-wrap">
+          <label for="global-search" class="sr-only">搜尋研究主題、學生姓名、教授、比賽獎項或頁碼</label>
+          <span class="search-icon" aria-hidden="true">⌕</span>
+          <input
+            id="global-search"
+            type="search"
+            placeholder="搜尋題目、學生、獎項、教授、物種或頁碼（如 P.26）..."
+            autocomplete="off"
+          />
+          <button id="clear-search-btn" class="clear-search-btn" type="button" hidden aria-label="清除搜尋">✕</button>
+        </div>
+      </div>
+
+      <nav class="tab-nav" id="tab-nav" aria-label="十大主題分頁導覽"></nav>
+    </div>
+  </header>
+
+  <main id="app-main" class="app-main"></main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-links" aria-label="延伸學習與原始資料連結">
+        <a href="https://youtu.be/tBrkGSKiAn8" target="_blank" rel="noopener noreferrer">▶ 教學影片（YouTube）↗</a>
+        <span aria-hidden="true">·</span>
+        <a href="https://froglssh.github.io/lssh-bio-research-topics-full-2026/" target="_blank" rel="noopener noreferrer">🔊 有聲版簡報網頁（公開免密碼）↗</a>
+        <span aria-hidden="true">·</span>
+        <a href="https://drive.google.com/drive/u/0/folders/0B5e4KVIrWG40Zno1c2dOWTRIU28?resourcekey=0-jwxapucMIodWijm-TMe0QQ" target="_blank" rel="noopener noreferrer">📁 歷屆專題成果報告書（Google 雲端總資料夾）↗</a>
+      </div>
+      <p>臺北市立麗山高級中學 生物科專題研究與科展競賽典藏彙編（涵蓋完整 500 頁簡報、海報與得獎紀錄）</p>
+      <p class="footer-motto">Love biology · Love yourself · Love nature life｜探尋繽紛美妙的生物・編織幸福圓滿的生命</p>
+    </div>
+  </footer>
+
+  <!-- 全螢幕簡報播放 / 海報放大檢視器 -->
+  <div id="lightbox" class="lightbox" hidden role="dialog" aria-modal="true" aria-label="全螢幕簡報與海報播放器">
+    <div class="lightbox-backdrop" data-close="true"></div>
+    <div class="lightbox-panel">
+      <div class="lightbox-topbar">
+        <div class="lightbox-info">
+          <div class="lb-badges-row">
+            <span id="lb-page-badge" class="lb-badge"></span>
+            <span id="lb-role-badge" class="lb-role-badge" hidden></span>
+          </div>
+          <h2 id="lb-title" class="lb-title"></h2>
+          <p id="lb-caption" class="lb-caption"></p>
+        </div>
+        <div class="lightbox-controls">
+          <button id="lb-autoplay-btn" class="lb-btn" type="button" title="自動播放／暫停（每 4.5 秒換頁）">▶ 自動播放</button>
+          <button id="lb-zoom-btn" class="lb-btn" type="button" title="切換縮放（原圖尺寸 / 符合視窗）">放大原圖</button>
+          <button id="lb-prev-btn" class="lb-btn" type="button" title="上一張 (←)">← 上一張</button>
+          <span id="lb-counter" class="lb-counter"></span>
+          <button id="lb-next-btn" class="lb-btn" type="button" title="下一張 (→)">下一張 →</button>
+          <button id="lb-fs-btn" class="lb-btn" type="button" title="切換螢幕全螢幕">⛶ 全螢幕</button>
+          <button id="lb-close-btn" class="lb-btn lb-close" type="button" title="關閉 (Esc)">✕ 關閉</button>
+        </div>
+      </div>
+      <div class="lb-progress-track"><div id="lb-progress-bar" class="lb-progress-bar"></div></div>
+      <div id="lb-stage" class="lightbox-stage">
+        <img id="lb-img" src="" alt="" />
+      </div>
+    </div>
+  </div>
+
+  <script src="data/catalog.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
