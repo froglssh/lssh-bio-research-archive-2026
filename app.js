@@ -389,7 +389,7 @@
           <p class="section-subtitle">搭配教學影片、500 頁有聲導覽簡報與歷屆原始報告書，完整延伸查詢與自學</p>
         </div>
         <div class="portal-links-grid">
-          <a class="portal-card is-video" href="https://youtu.be/nWEb1oT06OE" target="_blank" rel="noopener noreferrer">
+          <a class="portal-card is-video" href="https://youtu.be/6iPntHz3w50?si=EU-3FWOFcoLAMYUn" target="_blank" rel="noopener noreferrer">
             <div class="portal-card-top">
               <span class="portal-icon" aria-hidden="true">▶</span>
               <span class="portal-kicker">YOUTUBE 教學影片</span>
