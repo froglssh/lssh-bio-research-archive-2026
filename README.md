@@ -4,7 +4,7 @@
 
 ## 線上入口
 - **互動典藏網頁**：https://froglssh.github.io/lssh-bio-research-archive-2026/
-- **教學影片（YouTube）**：https://youtu.be/tBrkGSKiAn8
+- **教學影片（YouTube）**：https://youtu.be/nWEb1oT06OE
 - **有聲版簡報網頁（500 頁公開免密碼）**：https://froglssh.github.io/lssh-bio-research-topics-full-2026/
 - **歷屆專題成果報告書（Google 雲端總資料夾）**：https://drive.google.com/drive/u/0/folders/0B5e4KVIrWG40Zno1c2dOWTRIU28?resourcekey=0-jwxapucMIodWijm-TMe0QQ
 
